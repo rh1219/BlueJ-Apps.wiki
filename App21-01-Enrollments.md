@@ -1,7 +1,6 @@
-App21-01 Student Enrolments
-App211-enrollments
+# App21-01 Student Enrolments
 
-Description
+## Description
 This app is modelled on the way BNU (Bucks New University) works, and this is similar to most universities in the uk.
 See BSc Awards
 
@@ -9,7 +8,7 @@ A Student can enrol on a Course. The Course class stores the course code and the
 
 Codes or IDs are commonly used whenever you have many items (students, courses, modules) which might have similar or identical names. They are an essential part of the way relational database work. They have to be unique values, and ideally should be easy to recognise.
 
-Testing Requirements Stage 1
+## Testing Requirements Stage 1
 Document your testing by selecting View -> Show Terminal in BlueJ and then Select Options -> Record Method Calls. When the testing is complete save to a txt file as "Tests01.txt" in your App-211 folder. Ensure that Clear screen at method call is off.
 
 Create a new Course object called "computing" for example
@@ -39,7 +38,7 @@ To be replaced by a link to the students own text file
 
 Tests Stage 1
 
-New Requirements
+## New Requirements
 A new class called Module
 Variables for the code, title and credit value for a Module
 Methods to get the value of those variables
