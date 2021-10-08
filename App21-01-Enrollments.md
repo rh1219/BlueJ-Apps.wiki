@@ -20,17 +20,17 @@ Document your testing by selecting View -> Show Terminal in BlueJ and then Selec
 7. Print out the details of the student's course
 8. Screen shot your object bench at the end of testing and save the file in your app211-enrolments folder.
 9. Save your terminal window output to a txt file as "Tests01.txt" in your App-211 folder.
-|Course Code  |	Course Title|
------------------------------
-|BT1CTG1    |	BSc Computing|
-|BT1CWD1   	BSc Computing & Web|
-|MT1CYS1	BSc Cyber Security|
-|BT1GDV1	BSc Games Development|
-|BT1IGP1	BSc Games Production|
-|BB1ARI1	BSc Artificial Intelligence|
-|BT1SFT1	BSc Software Engineering|
-|BB1DSC1	BSc Data Science|
-|BB1BMI1	BSc Business Management and Information Technology|
+Course Code  Course Title
+
+BT1CTG1 BSc Computing
+BT1CWD1 BSc Computing & Web
+MT1CYS1	BSc Cyber Security|
+BT1GDV1	BSc Games Development
+BT1IGP1	BSc Games Production
+BB1ARI1	BSc Artificial Intelligence
+BT1SFT1	BSc Software Engineering
+BB1DSC1	BSc Data Science
+BB1BMI1	BSc Business Management and Information Technology
 _To be replaced by students own screen shot_
 
 Enrolments Tests Stage 1
