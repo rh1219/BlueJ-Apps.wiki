@@ -4,7 +4,7 @@
 ## Course: Computer Science
 I am interested in cyber security and web development. I enrolled in this course because I've been studying Computer Science since secondary school and I enjoy learning about it.
 ## CO452 Lesson: Andrew 10:00am on Friday
-1. [App21-01-Enrollments]()   
+1. [App21-01-Enrollments](https://github.com/rh1219/BlueJ-Apps/wiki/App21-01-Enrollments)   
 2. [App21-02-Grades]()   
 3. [App21-03-Products]()
 4. [App21-04-Stock]()
