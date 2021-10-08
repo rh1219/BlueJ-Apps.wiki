@@ -55,7 +55,8 @@ Print out the details of this module again
 Print out the course's module details (exception thrown!)
 Add this module as part of the course
 Print out the details of the course's module
-Student Testing
+
+### Student Testing
 To be replaced by students own screen shot including the students own details
 
 Enrolments Tests Stage 1
@@ -64,14 +65,14 @@ To be replaced by links to the students own text files
 
 Tests Stage 1 Tests Stage 2
 
-BlueJ UML Design
+## BlueJ UML Design
 App211 Class Diagram
 
 This is produced using the BlueJ extension called UML Class Icons just to show the difference between a full UML class diagram and the simple class diagram produced by BlueJ.
 
 How to Install BlueJ Extensions
 
-Example Evaluation
+## Example Evaluation
 Usually completed by the student
 
 A course does not contain a list of students
