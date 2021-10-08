@@ -30,11 +30,11 @@ BB1ARI1	BSc Artificial Intelligence
 BT1SFT1	BSc Software Engineering
 BB1DSC1	BSc Data Science
 BB1BMI1	BSc Business Management and Information Technology
-To be replaced by students own screen shot
+_To be replaced by students own screen shot_
 
 Enrolments Tests Stage 1
 
-To be replaced by a link to the students own text file
+_To be replaced by a link to the students own text file_
 
 Tests Stage 1
 
@@ -58,11 +58,11 @@ Tests Stage 1
 7. Print out the details of the course's module
 
 ### Student Testing
-To be replaced by students own screen shot including the students own details
+_To be replaced by students own screen shot including the students own details_
 
 Enrolments Tests Stage 1
 
-To be replaced by links to the students own text files
+_To be replaced by links to the students own text files_
 
 Tests Stage 1 Tests Stage 2
 
