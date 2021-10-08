@@ -48,7 +48,7 @@ Tests Stage 1
 7. A method in the course class to add a module to a course.
 8. A modified Course print method that prints the details of the course and the module
 
-## Testing Requirements Stage 2
+###  Testing Requirements Stage 2
 1. Create a new module with code "CO452" and title "Programming Concepts"
 2. Print out the details of this module (credit should be 0)
 3. Set the credit for this module to 15
