@@ -71,8 +71,6 @@ App211 Class Diagram
 
 This is produced using the BlueJ extension called UML Class Icons just to show the difference between a full UML class diagram and the simple class diagram produced by BlueJ.
 
-How to Install BlueJ Extensions
-
 ## Example Evaluation
 _Usually completed by the student_
 1. A course does not contain a list of students
