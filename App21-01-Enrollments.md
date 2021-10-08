@@ -11,15 +11,15 @@ Codes or IDs are commonly used whenever you have many items (students, courses, 
 ## Testing Requirements Stage 1
 Document your testing by selecting View -> Show Terminal in BlueJ and then Select Options -> Record Method Calls. When the testing is complete save to a txt file as "Tests01.txt" in your App-211 folder. Ensure that Clear screen at method call is off.
 
-Create a new Course object called "computing" for example
-Set the BNU Course code (see below) and the course title to your own course title for example "BSc Computing".
-Print the course details.
-Create a new student object with your name and your student id.
-Print out the details the student object.
-Enrol the student on the Course.
-Print out the details of the student's course
-Screen shot your object bench at the end of testing and save the file in your app211-enrolments folder.
-Save your terminal window output to a txt file as "Tests01.txt" in your App-211 folder.
+1. Create a new Course object called "computing" for example
+2. Set the BNU Course code (see below) and the course title to your own course title for example "BSc Computing".
+3. Print the course details.
+4. Create a new student object with your name and your student id.
+5. Print out the details the student object.
+6. Enrol the student on the Course.
+7. Print out the details of the student's course
+8. Screen shot your object bench at the end of testing and save the file in your app211-enrolments folder.
+9. Save your terminal window output to a txt file as "Tests01.txt" in your App-211 folder.
 Course Code	Course Title
 BT1CTG1	BSc Computing
 BT1CWD1	BSc Computing & Web
