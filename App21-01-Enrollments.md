@@ -39,22 +39,23 @@ To be replaced by a link to the students own text file
 Tests Stage 1
 
 ## New Requirements
-A new class called Module
-Variables for the code, title and credit value for a Module
-Methods to get the value of those variables
-A method to set a value for the module's credit.
-A method to print all the details of a module.
-A new variable so that a course can contain one module
-A method in the course class to add a module to a course.
-A modified Course print method that prints the details of the course and the module
-Testing Requirements Stage 2
-Create a new module with code "CO452" and title "Programming Concepts"
-Print out the details of this module (credit should be 0)
-Set the credit for this module to 15
-Print out the details of this module again
-Print out the course's module details (exception thrown!)
-Add this module as part of the course
-Print out the details of the course's module
+1. A new class called Module
+2. Variables for the code, title and credit value for a Module
+3. Methods to get the value of those variables
+4. A method to set a value for the module's credit.
+5. A method to print all the details of a module.
+6. A new variable so that a course can contain one module
+7. A method in the course class to add a module to a course.
+8. A modified Course print method that prints the details of the course and the module
+
+## Testing Requirements Stage 2
+1. Create a new module with code "CO452" and title "Programming Concepts"
+2. Print out the details of this module (credit should be 0)
+3. Set the credit for this module to 15
+4. Print out the details of this module again
+5. Print out the course's module details (exception thrown!)
+6. Add this module as part of the course
+7. Print out the details of the course's module
 
 ### Student Testing
 To be replaced by students own screen shot including the students own details
