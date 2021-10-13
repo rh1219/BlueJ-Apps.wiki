@@ -1,5 +1,3 @@
-![](https://imgur.com/a/3NO6tU2)
-
 # App21-01 Student Enrolments
 
 ## Description
