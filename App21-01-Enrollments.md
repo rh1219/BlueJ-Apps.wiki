@@ -1,6 +1,7 @@
 # App21-01 Student Enrolments
-https://github.com/rh1219/BlueJ-Apps/blob/master/app211-enrollments/images/App21-01-Object%20Bench%20(Added%20Module%20Class).PNG
-## Description
+
+![](https://github.com/rh1219/BlueJ-Apps/blob/master/app211-enrollments/images/App21-01-Object%20Bench%20(Added%20Module%20Class).PNG)
+
 This app is modelled on the way BNU (Bucks New University) works, and this is similar to most universities in the uk.
 See BSc Awards
 
