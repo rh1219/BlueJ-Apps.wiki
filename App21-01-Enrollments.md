@@ -60,7 +60,7 @@ Tests Stage 1
 7. Print out the details of the course's module
 
 ### Student Testing
-https://github.com/rh1219/BlueJ-Apps/blob/master/app212-grades/app211-enrollments/images/App21-01-Test02.PNG
+![](https://github.com/rh1219/BlueJ-Apps/blob/master/app212-grades/app211-enrollments/images/App21-01-Test02.PNG)
 
 Enrolments Tests Stage 1
 
