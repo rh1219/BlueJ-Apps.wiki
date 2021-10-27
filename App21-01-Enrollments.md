@@ -36,7 +36,7 @@ _To be replaced by students own screen shot_
 
 Enrolments Tests Stage 1
 
-_To be replaced by links to the students own text files_
+https://github.com/rh1219/BlueJ-Apps/blob/master/app211-enrollments/tests/Tests01.txt
 
 Tests Stage 1
 
