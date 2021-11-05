@@ -1,4 +1,4 @@
-# App21-02: Grades
+# App21-02 Grades
 ![](https://github.com/rh1219/BlueJ-Apps/blob/master/app212-grades/images/App21-02%20Object%20Bench.PNG)
 ## Description
 This application is modelled on the real situation of completing a BSc (Hons) Degree at Bucks New University, if 
