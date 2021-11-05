@@ -22,8 +22,6 @@ Document your testing by selecting View -> Show Terminal in BlueJ and then Selec
 8. Screen shot your object bench at the end of testing and save the file in your app211-enrolments folder.
 9. Save your terminal window output to a txt file as "Tests01.txt" in your App-211 folder.
 
-Enrolments Tests Stage 1
-
 [Tests Stage 1](https://github.com/rh1219/BlueJ-Apps/blob/master/app211-enrollments/tests/Tests01.txt)
 
 ## New Requirements
