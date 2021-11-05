@@ -53,7 +53,6 @@ Document your testing by selecting View -> Show Terminal in BlueJ and then Selec
 ![](https://github.com/rh1219/BlueJ-Apps/blob/master/app211-enrollments/images/App21-01-Completed%20Testing.PNG)
 
 ## BlueJ UML Design
-App211 Class Diagram
 ![](https://github.com/rh1219/BlueJ-Apps/blob/master/app211-enrollments/images/App21-01-Classes%20Screenshot.PNG)
 
 ## Example Evaluation
