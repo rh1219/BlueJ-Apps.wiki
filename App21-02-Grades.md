@@ -77,8 +77,6 @@ Code needs to be added to:-
 The tests can be completed using the BlueJ object-bench and some test code.  The results recorded in the terminal window and saved as a text file.
 The text file should be stored in the repository, and a link to that file added here.
 
-<em>To be added by the student</em>
-
 [Testing Stage 1](https://github.com/rh1219/BlueJ-Apps/blob/master/app212-grades/tests/Tests01.txt)
 [Testing Stage 2](https://github.com/rh1219/BlueJ-Apps/blob/master/app212-grades/tests/tests02.txt)  
 
