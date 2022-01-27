@@ -3,7 +3,7 @@
 
 ## Description (10 Marks)
 
-You need to go through the locations until you can find the key that can open the vault. Once you open the vault you win the game. If you don't find the key before you run out of stamina you lose the game.
+My game is based in an old, abandoned mining facility. You must to go through the locations until you can find the key that can open the vault. Once you open the vault you win the game. If you don't find the key before you run out of stamina you lose the game.
 
 This game is based on the classic console based game  *Colossal Cave Adventure* by Will Crowther (1975) see
   
