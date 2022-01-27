@@ -74,9 +74,13 @@ These walkthroughs should include*
 *Each member of the team must have posted at least 5 issues and a total of 10 issues*
 
 ## Application Evaluation (10 Marks for 5 improvements)
-*An evaluation with list of at least 5 ways the game can be improved or extended.*
+
 I could add more rooms, this would extend the time the game can be played for.
+
 I could add more items that are available to pick up, this can improve the gaming experience and help players beat the game easier.
+
 I could add enemies to the game, this would add a level of difficulty to the game which would make gameplay last longer.
+
 I could add NPCs to the game, this adds more story to the game also making gameplay last longer.
+
 I could add puzzles to the game, this also adds a level of difficulty to the game.
