@@ -2,7 +2,8 @@
 *[IntelliJ Ultimate IDEA IJ-App06-Zuul Project](https://github.com/BNU-CO452/BlueJ-Apps)*
 
 ## Description (10 Marks)
-*The student should write a description of their specific game, including how the game can be won or lost*     
+
+You need to go through the rooms until you can find the keycard that opens the vault. Once you open the vault you win the game. If you don't find the keycard within the time limit you lose the game.
 
 This game is based on the classic console based game  *Colossal Cave Adventure* by Will Crowther (1975) see
   
