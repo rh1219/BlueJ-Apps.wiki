@@ -3,7 +3,7 @@
 
 ## Description (10 Marks)
 
-You need to go through the rooms until you can find the keycard and collect enough points to open the vault. Once you open the vault you win the game. If you don't find the keycard and get enough points within the time limit you lose the game.
+You need to go through the locations until you can find the key that can open the vault. Once you open the vault you win the game. If you don't find the key before you run out of stamina you lose the game.
 
 This game is based on the classic console based game  *Colossal Cave Adventure* by Will Crowther (1975) see
   
@@ -62,7 +62,7 @@ These walkthroughs should include*
 
 1. Going into each of the rooms
 2. Winning the game
-3. Loosing the game
+3. Losing the game
 4. Picking up each item
 5. Using each item
 6. Using each command word
