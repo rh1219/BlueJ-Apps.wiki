@@ -52,7 +52,7 @@ Using this pattern each **Command** is a kind of **ZuulCommand** (inheritance) a
 *Each member of the team must product at least 10 Black Box tests and a minimum of 20 in total*
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|    
-| 01 | South from Outside  | "Go South" from outside | Enter Slit |  | |    
+| 01 | South from Outside  | "Go South" from outside | Enter miner's building |  | |    
 | 02 | North from Outside | "Go North" from outside | No exit message |  | |    
 | 03 | Wrong Direction | "Go to vault" from office| Incorrect direction message |  | |    
 ## Game Walkthroughs (Testing 40% of total)
