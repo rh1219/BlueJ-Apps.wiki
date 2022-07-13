@@ -54,7 +54,7 @@ Using this pattern each **Command** is a kind of **ZuulCommand** (inheritance) a
 |:---:|-----|------|------|------|------|    
 | 01 | South from Outside  | "Go South" from outside | Enter Slit |  | |    
 | 02 | North from Outside | "Go North" from outside | No exit message |  | |    
-| 03 | Wrong Direction | "Go Home" from valley | Go where? message |  | |    
+| 03 | Wrong Direction | "Go to vault" from valley | Incorrect direction message |  | |    
 ## Game Walkthroughs (Testing 40% of total)
 
 *To test the game the student must produce one example walkthrough of playing the game such as the one shown below, and demonstrate a walkthrough live.
