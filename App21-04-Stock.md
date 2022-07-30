@@ -86,7 +86,7 @@ Please watch this video [How to Create Class and Use Case Diagrams using Visual 
 | 03 | Add Product | "add", new ID and name | Product added |  | |
 | 04 | Add Product | "add", existing ID | Error Message |  | |
 | 05 | Remove Product | "remove", existing ID | Product Removed |  | |
-| 06 | Remove Product | "remove", non-existing ID | Error Message |  | |
+| 06 | Remove Product | "remove", non-existing ID | Error Message | Error | |
 | 07 | Buy Product | "buy", id = 100, amount = 4 | Stock increased by 4 |  | |
 | 08 | Sell Product | "sell", id = 100, amount = 4 | Stock decreased by 4 |  | |
 | 09 | Search Products | "search", name = "xxx" | Products that match "xxx" |  | |
