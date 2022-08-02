@@ -88,8 +88,8 @@ A list of 5 possible limitations of its functionality or improvements that could
 
 <em>To be Added by the student</em>
 
-1. Feature/Improvement/Limitation
-2. Feature/Improvement/Limitation
-3. Feature/Improvement/Limitation
-4. Feature/Improvement/Limitation
-5. Feature/Improvement/Limitation
+1. No user interface.
+2. The application could also use percentages.
+3. Some courses could need more than 4 modules. There is a 4 module limit on this app.
+4. Long term data storage could be used. A database could be used to store student information.
+5. Removing unused classes can make code easier to read.
