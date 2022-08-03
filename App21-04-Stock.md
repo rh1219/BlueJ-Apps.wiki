@@ -103,4 +103,4 @@ Please watch this video [How to Create Class and Use Case Diagrams using Visual 
 2. Users of the app having accounts that are tracked so an admin can make sure it is secure
 3. Alerts when stock is low
 4. Database/Saving data so that it doesn't need to be entered each time
-5. Customers can track orders
+5. Allows you to track orders
