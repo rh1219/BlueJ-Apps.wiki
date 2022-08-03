@@ -72,7 +72,7 @@ A list of 5 possible limitations of its functionality or improvements that could
 
 <em>To be Added by the student</em>
 
-1. No user interface
+1. Add user interface
 2. Automation could be added
 3. Notificationss for low stock and restocking
 4. Saving feature so data is saved
