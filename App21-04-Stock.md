@@ -92,4 +92,4 @@ You may want to use the **StockDemo** class to add more products to the stock to
 2. Users of the app having accounts that are tracked so an admin can make sure it is secure
 3. Alerts when stock is low
 4. Database/Saving data so that it doesn't need to be entered each time
-5. Allows you and customers to track orders
+5. A feature to allow you and customers to track orders
