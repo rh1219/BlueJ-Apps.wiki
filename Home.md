@@ -5,8 +5,8 @@ I've always been fascinated by various types of technology. This inspired me to 
 
 ## CO452 Lesson: Andrew 10:00am on Friday
 1. [App21-01-Enrollments](https://github.com/rh1219/BlueJ-Apps/wiki/App21-01-Enrollments)   
-2. [App21-02-Grades]()   
-3. [App21-03-Products]()
-4. [App21-04-Stock]()
+2. [App21-02-Grades](https://github.com/rh1219/BlueJ-Apps/wiki/App21-02-Grades)   
+3. [App21-03-Products](https://github.com/rh1219/BlueJ-Apps/wiki/App21-03-Products)
+4. [App21-04-Stock](https://github.com/rh1219/BlueJ-Apps/wiki/App21-04-Stock)
 5. ~~App21-05-Songs (TCA)~~
-5. [App21-06-Zuul]()
+5. [App21-06-Zuul](https://github.com/rh1219/BlueJ-Apps/wiki/App21-06-Zuul)
