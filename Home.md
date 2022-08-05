@@ -1,6 +1,5 @@
 # Student Name: Rahaat Hussain
 ## Student ID: 100157521
-[Watch this Video on How to Create Your Wiki Pages](https://youtu.be/pGLc8avz4e8)
 ## Course: Computer Science
 I've always been fascinated by various types of technology. This inspired me to study Computer Science in secondary school, and I liked learning about it  so I continued to study it in college and now university. I am particularly interested in of cyber security and web development.
 
