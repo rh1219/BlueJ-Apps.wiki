@@ -61,7 +61,7 @@ You may want to use the **StockDemo** class to add more products to the stock to
 
 ## Program Design
 ### UML: Use Case Diagram
-
+![](https://github.com/rh1219/BlueJ-Apps/blob/master/app214-stock/images/diagram.PNG)
 
 ### UML: Class Diagram (10 marks)
 ![](https://github.com/rh1219/BlueJ-Apps/blob/master/app214-stock/images/Class%20Diagram.vpd.jpg)
