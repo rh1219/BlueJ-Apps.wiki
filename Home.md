@@ -2,7 +2,7 @@
 ## Student ID: 100157521
 [Watch this Video on How to Create Your Wiki Pages](https://youtu.be/pGLc8avz4e8)
 ## Course: Computer Science
-I have always been interested in different kinds of technology. This made me choose to study Computer Science in secondary school and I enjoyed learning about it, so I carried on studying Computer Science as my main focus in College and now University. I am mostly interested in the cyber security and web development aspects of Computer Science.
+I've always been fascinated by various types of technology. This inspired me to study Computer Science in secondary school, and I liked learning about it  so I continued to study it in college and now university. I am particularly interested in of cyber security and web development.
 
 ## CO452 Lesson: Andrew 10:00am on Friday
 1. [App21-01-Enrollments](https://github.com/rh1219/BlueJ-Apps/wiki/App21-01-Enrollments)   
