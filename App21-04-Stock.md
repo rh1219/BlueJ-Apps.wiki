@@ -86,7 +86,7 @@ You may want to use the **StockDemo** class to add more products to the stock to
 ## Evaluation (10  Marks)
 *Imagine that Amazon were considering switching to use your java application, name the 5 most important features that you would need to add in order for it to be useable to Amazon*
 1. More properties of items for e.g. price and weight
-2. Users of the app having accounts that are tracked so an admin can make sure it is secure
+2. Staff members using the app having accounts that are tracked so an admin can make sure they are using it properly
 3. Alerts when stock is low
 4. Database/Saving data so that it doesn't need to be entered each time
 5. A feature to allow you and customers to track orders
