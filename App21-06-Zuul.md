@@ -14,7 +14,7 @@ This game is based on the classic console based game  *Colossal Cave Adventure* 
 
 ## User Requirements (10 Marks)
 
-1. The game will have a map with 8 connected locations. 
+1. The game will have a map with 8 connected locations. (Campsite, Outside, Miner's Building, Cave Entrance, etc.)
 2. The player can pickup items. (Flashlight, Snorkel, Key...)
 3. Items that the player picks up will help them explore certain areas.
 4. The player will be able to use a number of commands. (Go, Inventory, Help, Restart, Exit...)
