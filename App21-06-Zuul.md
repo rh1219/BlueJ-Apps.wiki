@@ -55,15 +55,18 @@ Using this pattern each **Command** is a kind of **ZuulCommand** (inheritance) a
 | 01 | South from Outside  | "Go South" from outside | Enter miner's building | Enter miner's building | |    
 | 02 | North from Outside | "Go West" from outside | Enter Campsite | Enter campsite | |    
 | 03 | South from Office | "Go South" from office| Enter vault | Enter vault | |
-| 04 | Wrong Direction | "Go North" from outside| No exit message | No exit message | |
-| 05 | Wrong Direction | "Go to vault"| Incorrect direction message | Incorrect direction message | |
-| 06 | Wrong Direction | "Go S" from outside| Incorrect direction message | Incorrect direction message | |
-| 07 | The player can pick up the key | "Take key" from underground lake | Key is placed in inventory | Error | |
-| 08 | The player can pick up the flashlight | "Take flashlight" from campsite | Flashlight is placed in inventory | Error | |
-| 09 | The player can use the key | "Use key" in vault | Vault opens | Error | |
-| 10 | The player can use the snorkel | "Use snorkel" in underground lake | Player can enter lake | Error | |
-| 11 | Game ends after 20 minutes if you don't win |  | Game outputs "Game over, you have lost!" |  | |
-| 12 | Game ends after you open the vault | player uses key in vault | Game outputs "You have found the treasure, well done!" |  | |
+| 04 | North from Cave Entrance | "Go North" from cave entrance | Enter cave entrance | Enter cave entrance | |
+| 05 | East from Cave Entrance | "Go East" cave entrance | Enter underground lake | Enter underground lake | |
+| 06 | South from Office | "Go South" from office| Enter vault | Enter vault | |
+| 07 | Wrong Direction | "Go North" from outside| No exit message | No exit message | |
+| 08 | Wrong Direction | "Go to vault"| Incorrect direction message | Incorrect direction message | |
+| 09 | Wrong Direction | "Go S" from outside| Incorrect direction message | Incorrect direction message | |
+| 10 | The player can pick up the key | "Take key" from underground lake | Key is placed in inventory | Error | |
+| 11 | The player can pick up the flashlight | "Take flashlight" from campsite | Flashlight is placed in inventory | Error | |
+| 12 | The player can use the key | "Use key" in vault | Vault opens | Error | |
+| 13 | The player can use the snorkel | "Use snorkel" in underground lake | Player can enter lake | Error | |
+| 14 | Game ends after 20 minutes if you don't win |  | Game outputs "Game over, you have lost!" |  | |
+| 15 | Game ends after you open the vault | player uses key in vault | Game outputs "You have found the treasure, well done!" |  | |
                 
 ## Game Walkthroughs (Testing 40% of total)
 
