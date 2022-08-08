@@ -53,8 +53,9 @@ Using this pattern each **Command** is a kind of **ZuulCommand** (inheritance) a
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|    
 | 01 | South from Outside  | "Go South" from outside | Enter miner's building | Enter miner's building | |    
-| 02 | North from Outside | "Go North" from outside | No exit message | No exit message | |    
-| 03 | Wrong Direction | "Go to vault" from outside| Incorrect direction message | Incorrect direction message | |    
+| 02 | North from Outside | "Go West" from outside | Enter Campsite | Enter Campsite | |    
+| 03 | South from Office | "Go South" from office| Enter vault | Enter vault | |
+| 04 | Wrong Direction | "Go North" from outside| Incorrect direction message | Incorrect direction message | |        
 ## Game Walkthroughs (Testing 40% of total)
 
 *To test the game the student must produce one example walkthrough of playing the game such as the one shown below, and demonstrate a walkthrough live.
