@@ -70,6 +70,8 @@ Using this pattern each **Command** is a kind of **ZuulCommand** (inheritance) a
 | 16 | Game gives an option to try again | Player inputs "try again" | Game restarts | Error | |
 | 17 | Game ends after you open the vault | Player uses key in vault | Game outputs "You have found the treasure, well done!" | Error | |
 | 18 | Player can view inventory | Player inputs "inventory" | Game outputs items in inventory | Error | |
+| 19 | Player can choose to restart game | Player inputs "restart game" | Game restarts | Error | |
+| 20 | Player can exit game | Player inputs "exit game" | Application ends | Error | |
                 
 ## Game Walkthroughs (Testing 40% of total)
 
