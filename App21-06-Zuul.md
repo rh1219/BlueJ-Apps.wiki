@@ -58,7 +58,8 @@ Using this pattern each **Command** is a kind of **ZuulCommand** (inheritance) a
 | 04 | Wrong Direction | "Go North" from outside| No exit message | No exit message | |
 | 05 | Wrong Direction | "Go to vault"| Incorrect direction message | Incorrect direction message | |
 | 06 | Wrong Direction | "Go S" from outside| Incorrect direction message | Incorrect direction message | |
-| 07 | The player can pick up the key | "Take key" from Underground lake | Key is placed in inventory | Error | |
+| 07 | The player can pick up the key | "Take key" from underground lake | Key is placed in inventory | Error | |
+| 08 | The player can pick up the flashlight | "Take flashlight" from campsite | Flashlight is placed in inventory | Error | |
                 
 ## Game Walkthroughs (Testing 40% of total)
 
