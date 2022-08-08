@@ -63,7 +63,7 @@ Using this pattern each **Command** is a kind of **ZuulCommand** (inheritance) a
 | 09 | The player can use the key | "Use key" in vault | Vault opens | Error | |
 | 10 | The player can use the snorkel | "Use snorkel" in underground lake | Player can enter lake | Error | |
 | 11 | Game ends after 20 minutes if you don't win |  | Game outputs "Game over, you have lost!" |  | |
-| 12 | Game ends after you open the vault |  | Game outputs "You have found the treasure, well done!" |  | |
+| 12 | Game ends after you open the vault | "Use key" in vault | Game outputs "You have found the treasure, well done!" |  | |
                 
 ## Game Walkthroughs (Testing 40% of total)
 
