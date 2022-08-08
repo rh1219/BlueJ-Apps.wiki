@@ -13,16 +13,13 @@ This game is based on the classic console based game  *Colossal Cave Adventure* 
 * [Play the Game](https://grack.com/demos/adventure/)
 
 ## User Requirements (10 Marks)
-*The student should replace the general user requirements below with a full set of specific user requirements of their chosen game* 
 
-You have been tasked with creating a new small version of Zuul to use as proof of concept.  
-For this purpose you game should contain a minimum of 8 locations.  
-The game prototype must include the following new features:-
-1. Add a Player object with status including 2 attributes such as energy level and a score.
-2. A set of Items that the player can pick up and use (minimum of 4)
-3. A Map object that contains a set of at least 8 interconnected locations
-4. An increased set of recognised commands (minimum of 2 additional commands)
-5. A clear single objective with a way of winning the game, and losing the game.
+1. The game will have a map with 8 connected locations. 
+2. The player can pickup items. (Flashlight, Snorkel, Key...)
+3. Items that the player picks up will help them explore certain areas.
+4. The player will be able to use a number of commands. (Go, Inventory, Help, Restart, Exit...)
+5. The player must collect the key that opens the vault within 20 minutes to win the game.
+6. If the player can't beat the game in 20 minutes then they lose.
 
 Students can work in teams of 2 for this application.
 
