@@ -11,7 +11,7 @@ This game is based on the classic console based game *Colossal Cave Adventure* b
 3. Items that the player picks up will help them explore certain areas.
 4. The player will be able to use a number of commands. (Go, Inventory, Help, Restart, Exit...)
 5. The player must collect the key that opens the vault within 20 minutes to win the game.
-6. If the player can't beat the game in 20 minutes then they lose.
+6. If the player can't beat the game within 20 minutes then they lose.
 
 ## Zuul Locations (10 Marks)
 ![](https://github.com/rh1219/BlueJ-Apps/blob/master/app216-zuul/images/Game%20Rooms.PNG)
