@@ -57,7 +57,7 @@ Using this pattern each **Command** is a kind of **ZuulCommand** (inheritance) a
 | 03 | South from Office | "Go South" from office| Enter vault | Enter vault | |
 | 04 | North from Cave Entrance | "Go North" from cave entrance | Enter cave entrance | Enter cave entrance | |
 | 05 | East from Cave Entrance | "Go East" cave entrance | Enter underground lake | Enter underground lake | |
-| 06 | South from Office | "Go South" from office| Enter vault | Enter vault | |
+| 06 | East from Miner's Building | "Go East" from miner's building | Enter office | Enter office | |
 | 07 | Wrong Direction | "Go North" from outside| No exit message | No exit message | |
 | 08 | Wrong Direction | "Go to vault"| Incorrect direction message | Incorrect direction message | |
 | 09 | Wrong Direction | "Go S" from outside| Incorrect direction message | Incorrect direction message | |
