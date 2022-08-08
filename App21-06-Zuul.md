@@ -62,6 +62,7 @@ Using this pattern each **Command** is a kind of **ZuulCommand** (inheritance) a
 | 08 | The player can pick up the flashlight | "Take flashlight" from campsite | Flashlight is placed in inventory | Error | |
 | 09 | The player can use the key | "Use key" in vault | Vault opens | Error | |
 | 10 | The player can use the snorkel | "Use snorkel" in underground lake | Player can enter lake | Error | |
+| 11 | Game ends after 20 minutes |  | Game outputs "Game over, you have lost!" |  | |
                 
 ## Game Walkthroughs (Testing 40% of total)
 
