@@ -2,15 +2,7 @@
 
 ## Description (10 Marks)
 
-My game is based in an old, abandoned mining facility. You must to go through the locations until you can find the key that can open the vault. Once you open the vault you win the game. If you don't find the key before you run out of time you lose the game.
-
-This game is based on the classic console based game  *Colossal Cave Adventure* by Will Crowther (1975) see
-  
-* [Colossal Cave Adventure Short Play](https://www.youtube.com/watch?v=sfGrPM5Bxeo&ab_channel=FridayNightArcade)     
-* [Colossal Cave Adventure Play Through](https://www.youtube.com/watch?v=O3etkSoHrR8&ab_channel=GladeSwope)      
-* [Colossal Cave Adventure Clone GitHub Repo](https://www.youtube.com/watch?v=UFu1WGJP6rQ&ab_channel=RedHatDeveloper)  
-* [GitHub Repository](https://github.com/tvall43/open-adventure)   
-* [Play the Game](https://grack.com/demos/adventure/)
+This game is based on the classic console based game *Colossal Cave Adventure* by Will Crowther (1975). My version of the game is based in an old, abandoned mining facility. You must to go through the locations until you can find the key that can open the vault. Once you open the vault you win the game. If you don't find the key before you run out of time you lose the game.
 
 ## User Requirements (10 Marks)
 
